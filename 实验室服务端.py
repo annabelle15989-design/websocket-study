@@ -46,3 +46,7 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+#每次运行步骤如下：
+#cd /d D:\1.大三上学期\websocket
+#python 实验室服务端.py
